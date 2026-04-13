@@ -157,7 +157,7 @@ with app.app_context():
         db.session.commit()
         print("✅ Admin created | admin / admin123")
     else:
-        print("✅ Admin already exists")
+        print("✅ Admin Already Exists")
 
     # ================= CREATE EMPLOYEE =================
     employee = User.query.filter_by(username='employee').first()
@@ -565,3 +565,5 @@ def before_request():
 # ================= RUN SERVER =================
 if __name__ == '__main__':
     socketio.run(app, host='0.0.0.0', port=5000, debug=True)
+
+    
